@@ -2,9 +2,7 @@
 session_start();
 
 // Demo admin credentials for this student project
-$admin_email = "admin@banktel.com";
-$admin_password = "Admin@123";
-
+require_once "admin_config.php";
 $error = "";
 
 if ($_SERVER["REQUEST_METHOD"] == "POST") {
