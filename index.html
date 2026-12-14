@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BankTel - Create Account</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f4f7fb;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        .register-box {
+            background: white;
+            width: 100%;
+            max-width: 450px;
+            padding: 35px;
+            border-radius: 12px;
+            box-shadow: 0 4px 20px #00000015;
+        }
+
+        h2 {
+            text-align: center;
+            color: #102a56;
+            margin-bottom: 10px;
+        }
+
+        .subtitle {
+            text-align: center;
+            color: #666;
+            margin-bottom: 25px;
+        }
+
+        label {
+            display: block;
+            margin-bottom: 7px;
+            font-weight: bold;
+            color: #172554;
+        }
+
+        input, select {
+            width: 100%;
+            padding: 12px;
+            margin-bottom: 18px;
+            border: 1px solid #ccc;
+            border-radius: 6px;
+            font-size: 15px;
+        }
+
+        button {
+            width: 100%;
+            padding: 14px;
+            background: #102a56;
+            color: white;
+            border: none;
+            border-radius: 6px;
+            font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #087eae;
+        }
+
+        .links {
+            text-align: center;
+            margin-top: 20px;
+            line-height: 2;
+        }
+
+        a {
+            color: #087eae;
+            text-decoration: none;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="register-box">
+
+    <h2>Create Account</h2>
+    <p class="subtitle">Join BankTel Management System</p>
+
+    <form action="register.php" method="POST">
+
+        <label>Full Name</label>
+        <input type="text" name="full_name"
+               placeholder="Enter your full name" required>
+
+        <label>Email Address</label>
+        <input type="email" name="email"
+               placeholder="Enter your email" required>
+
+        <label>Phone Number</label>
+        <input type="tel" name="phone"
+               placeholder="Enter your phone number" required>
+
+        <label>Password</label>
+        <input type="password" name="password"
+               placeholder="Create password" required>
+
+        <label>Confirm Password</label>
+        <input type="password" name="confirm_password"
+               placeholder="Confirm password" required>
+
+        <label>Service Type</label>
+        <select name="service_type" required>
+            <option value="">Select Service</option>
+            <option value="Banking">Banking</option>
+            <option value="Telecom">Telecom</option>
+            <option value="Both">Both</option>
+        </select>
+
+        <button type="submit">Register</button>
+
+    </form>
+
+    <div class="links">
+        Already have an account?
+        <a href="login.html">Login</a>
+        <br>
+        <a href="index.html">Back to Home</a>
+    </div>
+
+</div>
+
+</body>
+</html>

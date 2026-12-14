@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mobile Recharge</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f2f5f9;
+            margin: 0;
+        }
+
+        header {
+            background: #123b65;
+            color: white;
+            text-align: center;
+            padding: 22px;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 480px;
+            margin: 35px auto;
+            background: white;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 3px 10px #ccc;
+        }
+
+        h2 {
+            text-align: center;
+            color: #123b65;
+        }
+
+        label {
+            display: block;
+            margin-top: 15px;
+            font-weight: bold;
+        }
+
+        input {
+            width: 100%;
+            padding: 12px;
+            margin-top: 7px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            box-sizing: border-box;
+        }
+
+        button {
+            width: 100%;
+            background: #123b65;
+            color: white;
+            padding: 13px;
+            border: none;
+            border-radius: 5px;
+            margin-top: 22px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+
+        button:hover {
+            background: #d49b24;
+        }
+
+        a {
+            display: block;
+            text-align: center;
+            margin-top: 18px;
+            color: #123b65;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Bank & Telecom Management System</h1>
+    <p>Mobile Recharge Service</p>
+</header>
+
+<div class="container">
+
+    <h2>Recharge Mobile</h2>
+
+    <form action="save_recharge.php" method="POST">
+
+        <label>Customer Name</label>
+        <input type="text" name="customer_name"
+               placeholder="Enter customer name" required>
+
+        <label>Phone Number</label>
+        <input type="tel" name="phone_number"
+               placeholder="Enter sample phone number" required>
+
+        <label>Recharge Amount (ETB)</label>
+        <input type="number" name="amount"
+               min="1" step="0.01"
+               placeholder="Enter amount" required>
+
+        <button type="submit">Submit Recharge</button>
+
+    </form>
+
+    <a href="telecom.html">Back to Telecom Services</a>
+
+</div>
+
+</body>
+</html>

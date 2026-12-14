@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Banking Services</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f2f5f9;
+        }
+
+        header {
+            background: #123b65;
+            color: white;
+            padding: 22px;
+            text-align: center;
+        }
+
+        nav {
+            background: #092b4a;
+            padding: 15px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 12px;
+            font-weight: bold;
+        }
+
+        .container {
+            padding: 35px 20px;
+            text-align: center;
+        }
+
+        .container h2 {
+            color: #123b65;
+            margin-bottom: 25px;
+        }
+
+        .services {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 20px;
+            max-width: 1000px;
+            margin: auto;
+        }
+
+        .card {
+            background: white;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 3px 10px #ccc;
+        }
+
+        .card h3 {
+            color: #123b65;
+            margin-bottom: 12px;
+        }
+
+        .card p {
+            color: #555;
+            margin-bottom: 18px;
+        }
+
+        .card a {
+            display: inline-block;
+            background: #123b65;
+            color: white;
+            padding: 10px 18px;
+            text-decoration: none;
+            border-radius: 5px;
+        }
+
+        .card a:hover {
+            background: #d49b24;
+        }
+
+        footer {
+            background: #092b4a;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Bank & Telecom Management System</h1>
+    <p>Banking Services</p>
+</header>
+
+<nav>
+    <a href="index.html">Home</a>
+    <a href="bank.html">Banking</a>
+    <a href="telecom.html">Telecom</a>
+    <a href="dashboard.php">Dashboard</a>
+    <a href="login.html">Login</a>
+</nav>
+
+<div class="container">
+
+    <h2>Our Banking Services</h2>
+
+    <div class="services">
+
+        <div class="card">
+            <h3>Account Management</h3>
+            <p>Create a new bank account.</p>
+            <a href="account.html">Create Account</a>
+        </div>
+
+        <div class="card">
+            <h3>View Accounts</h3>
+            <p>View registered bank account records.</p>
+            <a href="view_accounts.php">View Accounts</a>
+        </div>
+
+        <div class="card">
+            <h3>Deposit Service</h3>
+            <p>Record a demo deposit transaction.</p>
+            <a href="deposit.html">Make Deposit</a>
+        </div>
+
+        <div class="card">
+            <h3>Withdrawal Service</h3>
+            <p>Record a demo withdrawal transaction.</p>
+            <a href="withdrawal.html">Make Withdrawal</a>
+        </div>
+
+        <div class="card">
+            <h3>Transaction History</h3>
+            <p>View deposit and withdrawal records.</p>
+            <a href="view_transactions.php">View Transactions</a>
+        </div>
+
+    </div>
+
+</div>
+
+<footer>
+    <p>&copy; 2026 Bank & Telecom Management System</p>
+    <p>Student Project - Demo Records Only</p>
+</footer>
+
+</body>
+</html>

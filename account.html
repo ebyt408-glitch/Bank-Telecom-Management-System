@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bank Account Registration</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background: #eef3f8;
+            padding: 25px;
+        }
+
+        .container {
+            max-width: 500px;
+            margin: 30px auto;
+            background: white;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 3px 12px #ccc;
+        }
+
+        h2 {
+            text-align: center;
+            color: #071d35;
+        }
+
+        label {
+            display: block;
+            margin-top: 15px;
+            font-weight: bold;
+        }
+
+        input, select {
+            width: 100%;
+            padding: 12px;
+            margin-top: 7px;
+            border: 1px solid #ccc;
+            border-radius: 6px;
+        }
+
+        button {
+            width: 100%;
+            padding: 13px;
+            margin-top: 22px;
+            background: #087e8b;
+            color: white;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+        }
+
+        .back {
+            display: block;
+            text-align: center;
+            margin-top: 20px;
+            color: #087e8b;
+            text-decoration: none;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h2>Bank Account Registration</h2>
+
+    <form action="save_account.php" method="POST">
+
+        <label>Customer Full Name</label>
+        <input type="text" name="customer_name"
+               placeholder="Enter full name" required>
+
+        <label>Email Address</label>
+        <input type="email" name="email"
+               placeholder="Enter email" required>
+
+        <label>Phone Number</label>
+        <input type="tel" name="phone"
+               placeholder="Enter phone number" required>
+
+        <label>Account Type</label>
+        <select name="account_type" required>
+            <option value="">Select Account Type</option>
+            <option value="Saving">Saving Account</option>
+            <option value="Current">Current Account</option>
+        </select>
+
+        <label>Initial Deposit (ETB)</label>
+        <input type="number" name="initial_deposit"
+               min="0" step="0.01" value="0" required>
+
+        <button type="submit">Create Account</button>
+
+    </form>
+
+    <a class="back" href="bank.html">Back to Banking</a>
+
+</div>
+
+</body>
+</html>

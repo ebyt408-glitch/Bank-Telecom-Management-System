@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Internet Services</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f2f5f9;
+        }
+
+        header {
+            background: #123b65;
+            color: white;
+            text-align: center;
+            padding: 25px;
+        }
+
+        nav {
+            background: #092b4a;
+            padding: 15px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 12px;
+            font-weight: bold;
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: auto;
+            padding: 35px 20px;
+            text-align: center;
+        }
+
+        h2 {
+            color: #123b65;
+            margin-bottom: 25px;
+        }
+
+        .packages {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background: white;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 3px 10px #ccc;
+        }
+
+        .card h3 {
+            color: #123b65;
+            margin-bottom: 15px;
+        }
+
+        .card p {
+            color: #555;
+            margin: 10px 0;
+        }
+
+        .price {
+            font-size: 22px;
+            font-weight: bold;
+            color: #d49b24;
+            margin: 15px 0;
+        }
+
+        .card a {
+            display: inline-block;
+            background: #123b65;
+            color: white;
+            padding: 10px 18px;
+            text-decoration: none;
+            border-radius: 5px;
+            margin-top: 12px;
+        }
+
+        .card a:hover {
+            background: #d49b24;
+        }
+
+        .note {
+            margin-top: 25px;
+            color: #555;
+        }
+
+        footer {
+            background: #092b4a;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Bank & Telecom Management System</h1>
+    <p>Internet Services</p>
+</header>
+
+<nav>
+    <a href="index.html">Home</a>
+    <a href="bank.html">Banking</a>
+    <a href="telecom.html">Telecom</a>
+    <a href="dashboard.php">Dashboard</a>
+</nav>
+
+<div class="container">
+
+    <h2>Available Internet Packages</h2>
+
+    <div class="packages">
+
+        <div class="card">
+            <h3>Daily Package</h3>
+            <p>Data: 500 MB</p>
+            <p>Validity: 1 Day</p>
+            <p class="price">20 ETB</p>
+            <a href="mailto:support@example.com?subject=Daily%20Internet%20Package">
+                Request Package
+            </a>
+        </div>
+
+        <div class="card">
+            <h3>Weekly Package</h3>
+            <p>Data: 2 GB</p>
+            <p>Validity: 7 Days</p>
+            <p class="price">100 ETB</p>
+            <a href="mailto:support@example.com?subject=Weekly%20Internet%20Package">
+                Request Package
+            </a>
+        </div>
+
+        <div class="card">
+            <h3>Monthly Package</h3>
+            <p>Data: 10 GB</p>
+            <p>Validity: 30 Days</p>
+            <p class="price">350 ETB</p>
+            <a href="mailto:support@example.com?subject=Monthly%20Internet%20Package">
+                Request Package
+            </a>
+        </div>
+
+    </div>
+
+    <p class="note">
+        Note: These are sample packages for student project demonstration only.
+        They do not activate real internet services.
+    </p>
+
+</div>
+
+<footer>
+    <p>&copy; 2026 Bank & Telecom Management System</p>
+    <p>Student Project - Demo Records Only</p>
+</footer>
+
+</body>
+</html>
