@@ -39,3 +39,19 @@ Ambo University, Woliso Campus
 4. Import the database tables.
 5. Configure your local database connection.
 6. Open the project using localhost.
+   ## 📸 Project Screenshots
+
+### 1. Homepage
+![Homepage](screenshots/BankTel_Homepage.png)
+
+### 2. Login Page
+![Login Page](screenshots/Bank_login.png)
+
+### 3. User Dashboard
+![User Dashboard](screenshots/BankTel_Dashboard.png)
+
+### 4. Admin Login
+![Admin Login](screenshots/BankTel_Admin_Login.png)
+
+### 5. Admin Dashboard
+![Admin Dashboard](screenshots/BankTel_Admin_Dashboard.png)
